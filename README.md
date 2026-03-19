@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Idongesit! 👋
 
-<!--
-**idongesitb379-cell/idongesitb379-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an aspiring DevOps Engineer with a strong interest in backend systems, automation, and cloud technologies. I enjoy learning how systems work under the hood and building practical solutions that make deployment and infrastructure management easier.
 
-Here are some ideas to get you started:
+I am currently developing my skills in Linux, Git, Bash scripting, and CI/CD workflows while working on hands-on projects to strengthen my technical foundation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am driven by curiosity, consistency, and a passion for building reliable and efficient systems.
+
+## 🚀 About Me
+
+- 🔗 Connect with me on [LinkedIn](https://linkedin.com/in/idongesit-bassey-379767148)
+- 🌱 I'm currently learning **Jenkins**
+- 👥 I'm looking to collaborate on **backend projects**
+- 💬 Ask me about **anything tech**
+- 📧 How to reach me: [email me!](idongesitb379@gmail.com)
+
+## 📊 GitHub Stats
+
+![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=idongesitb379-cell&show_icons=true&theme=dark&count_private=true)
